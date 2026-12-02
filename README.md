@@ -1,18 +1,18 @@
 # Survival 2D
 
-Prot�tipo top-down de sobreviv�ncia para navegador. Explore a superf�cie, colete materiais e entre na caverna.
+Protótipo top-down de sobrevivência para navegador. Explore a superfície, colete materiais e entre na caverna.
 
-## Execu��o
+## Execução
 
-Com Node.js 22.13+ ou superior compat�vel com Vite 7:
+Com Node.js 22.13+ ou superior compatível com Vite 7:
 
 ```sh
 npm install
 npm run dev
 ```
 
-Use WASD ou as setas e pressione E junto a recursos e portais. Acrescente `?seed=cedro` � URL para reproduzir o mapa. O navegador conserva o �ltimo mundo localmente.
+Use WASD ou as setas e pressione E junto a recursos e portais. Acrescente `?seed=cedro` à URL para reproduzir o mapa. O navegador conserva o último mundo localmente.
 
-`npm run test` executa os testes de l�gica. `npm run check` executa TypeScript. `npm run build` gera a distribui��o.
+`npm run test` executa os testes de lógica. `npm run check` executa TypeScript. `npm run build` gera a distribuição.
 
-Veja [estado e verifica��es](docs/PROJECT_STATE.md) e [licen�as](docs/ASSET_LICENSES.md).
+Veja [estado e verificações](docs/PROJECT_STATE.md) e [licenças](docs/ASSET_LICENSES.md).

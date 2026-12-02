@@ -9,7 +9,7 @@ const directions=['up','right','down','left'];
 const lpcRows:Record<string,number>={up:0,left:1,down:2,right:3};
 const terrain:Ground[]=['grass','dirt','sand','water','floor','wall'];
 const variants=24;
-const labels:Record<Resource,string>={wood:'Madeira',stone:'Pedra',ore:'Min�rio'};
+const labels:Record<Resource,string>={wood:'Madeira',stone:'Pedra',ore:'Minério'};
 const tileOf=(p:Point)=>({x:Math.floor(p.x/TILE),y:Math.floor(p.y/TILE)});
 const center=(p:Point)=>({x:(p.x+0.5)*TILE,y:(p.y+0.5)*TILE});
 
@@ -161,21 +161,21 @@ export class SurvivalScene extends Phaser.Scene {
   private save(){
     this.state.position={x:this.player.x,y:this.player.y};
     if(!persist(this.state)){
-      this.message='Armazenamento local indispon�vel';
+      this.message='Armazenamento local indisponível';
       this.messageUntil=this.time.now+3500;
     }
   }
 
   private renderHud(obj?:ObjectTile){
-    const area=this.state.area==='cave'?'Caverna':'Superf�cie';
-    const inventory=Object.entries(this.state.inventory).map(([id,n])=>labels[id as Resource]+' '+n).join(' � ');
-    const prompt=obj?.kind==='portal'?(area==='Caverna'?'E � Voltar � superf�cie':'E � Entrar na caverna')
-      : obj?'E � Coletar '+labels[resourceOf(obj)!].toLowerCase():'';
+    const area=this.state.area==='cave'?'Caverna':'Superfície';
+    const inventory=Object.entries(this.state.inventory).map(([id,n])=>labels[id as Resource]+' '+n).join(' · ');
+    const prompt=obj?.kind==='portal'?(area==='Caverna'?'E · Voltar à superfície':'E · Entrar na caverna')
+      : obj?'E · Coletar '+labels[resourceOf(obj)!].toLowerCase():'';
     const display=(id:string,value:string)=>{
       const element=document.getElementById(id)!;
       if(element.textContent!==value)element.textContent=value;
     };
-    display('location',area+' � Seed '+this.state.seed);
+    display('location',area+' · Seed '+this.state.seed);
     display('inventory',inventory);
     display('hint',this.time.now<this.messageUntil && this.message?this.message:prompt);
   }

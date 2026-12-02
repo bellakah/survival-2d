@@ -18,7 +18,7 @@ test('seed reproduz o relevo e os recursos',()=>{
   assert.deepEqual(grounds,new Set(['water','sand','grass','dirt']));
   assert.equal(blocked(a,-1,0),true);
 });
-test('spawn, portal e recursos acess�veis em 12 seeds',()=>{
+test('spawn, portal e recursos acessíveis em 12 seeds',()=>{
   for(let i=0;i<12;i++) for(const area of ['surface','cave'] as const){
     const w=createWorld('seed-'+i,area), queue=[w.spawn];
     const seen=new Set([key(w.spawn.x,w.spawn.y)]);
@@ -40,7 +40,7 @@ test('spawn, portal e recursos acess�veis em 12 seeds',()=>{
     assert.ok([...w.objects.values()].some(o=>o.kind===(area==='cave'?'ore':'tree')));
   }
 });
-test('save preserva seed, regi�o, posi��o, invent�rio e remo��es',()=>{
+test('save preserva seed, região, posição, inventário e remoções',()=>{
   const save=newSave('cedro');
   save.area='cave';
   save.position={x:1000,y:1001};
@@ -50,7 +50,7 @@ test('save preserva seed, regi�o, posi��o, invent�rio e remo��es',()
   assert.equal(decodeSave('{'),null);
   assert.equal(decodeSave(JSON.stringify({...save,inventory:{ore:-1}})),null);
 });
-test('coleta rende cada recurso uma vez e a remo��o sobrevive ao reload',()=>{
+test('coleta rende cada recurso uma vez e a remoção sobrevive ao reload',()=>{
   const save=newSave('cedro');
   for(const area of ['surface','cave'] as const){
     save.area=area;
