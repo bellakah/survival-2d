@@ -1,0 +1,42 @@
+[
+  {
+    "file": "body-idle.png",
+    "source": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/blob/master/spritesheets/body/bodies/male/idle.png",
+    "gitBlob": "009ce1f9c282516a6a56621a0e5bcec91a080d8c"
+  },
+  {
+    "file": "body-walk.png",
+    "source": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/blob/master/spritesheets/body/bodies/male/walk.png",
+    "gitBlob": "b8dc1f810036bba50a1b79fcd6576c83cf908dff"
+  },
+  {
+    "file": "head-idle.png",
+    "source": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/blob/master/spritesheets/head/heads/human/male/idle.png",
+    "gitBlob": "28893d85f0c1a155d3745c3b729d2e18352bf1dc"
+  },
+  {
+    "file": "head-walk.png",
+    "source": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/blob/master/spritesheets/head/heads/human/male/walk.png",
+    "gitBlob": "39fed86d3efca96ef508938c4525facfb14d85dd"
+  },
+  {
+    "file": "shirt-idle.png",
+    "source": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/blob/master/spritesheets/torso/clothes/longsleeve/longsleeve/male/idle.png",
+    "gitBlob": "0ccaed1af1b6422b4916f9050d75a5c73dcfce8d"
+  },
+  {
+    "file": "shirt-walk.png",
+    "source": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/blob/master/spritesheets/torso/clothes/longsleeve/longsleeve/male/walk.png",
+    "gitBlob": "a572d6caa219aa2eb214f1d0461acc738398cacc"
+  },
+  {
+    "file": "pants-idle.png",
+    "source": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/blob/master/spritesheets/legs/cuffed/male/idle.png",
+    "gitBlob": "b5d228406deebddb78a55512d19471f69df63ef5"
+  },
+  {
+    "file": "pants-walk.png",
+    "source": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/blob/master/spritesheets/legs/cuffed/male/walk.png",
+    "gitBlob": "0111c47ee18558f36a6ff2a8ed531d0f3fa2e0d5"
+  }
+]

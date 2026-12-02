@@ -1,0 +1,27 @@
+[
+  {
+    "file": "terrain/rocks.png",
+    "source": "https://github.com/ElizaWy/LPC/blob/3e8710904ce1fc7ea9d70f6ccd0745b99efd54ec/Terrain/Rocks,%20Grasslands.png",
+    "sha": "6b59efa39dd6980812e8faaccf5ea2c0118f23eb"
+  },
+  {
+    "file": "terrain/Credits.txt",
+    "source": "https://github.com/ElizaWy/LPC/blob/3e8710904ce1fc7ea9d70f6ccd0745b99efd54ec/Terrain/Credits.txt",
+    "sha": "4eaf185d3afbbe64cdd2595e14e19c65d72f4dac"
+  },
+  {
+    "file": "terrain/spring.png",
+    "source": "https://github.com/ElizaWy/LPC/blob/3e8710904ce1fc7ea9d70f6ccd0745b99efd54ec/Terrain/terrain_spring.png",
+    "sha": "9ba58ea1d339a3e8bc0ad60bfd8dae3aa32959b0"
+  },
+  {
+    "file": "vegetation/trees-spring.png",
+    "source": "https://github.com/ElizaWy/LPC/blob/3e8710904ce1fc7ea9d70f6ccd0745b99efd54ec/Terrain/trees_spring.png",
+    "sha": "bf6c9bc1268a03a5a5c225367cd8bc522d8f5787"
+  },
+  {
+    "file": "vegetation/plants-spring.png",
+    "source": "https://github.com/ElizaWy/LPC/blob/3e8710904ce1fc7ea9d70f6ccd0745b99efd54ec/Terrain/plants_spring.png",
+    "sha": "c8868be6ab51d71e5e4138b9c934dd510100159e"
+  }
+]

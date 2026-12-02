@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+*.log
+*.local
+coverage/
+
+/.validation-*
+/survival-2d-history.bundle

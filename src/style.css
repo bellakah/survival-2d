@@ -1,0 +1,2 @@
+*{box-sizing:border-box}body{margin:0;background:#151d1b;color:#f1efdb;font:15px system-ui,sans-serif}main{width:min(980px,100%);margin:auto;padding:16px}header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}h1{font-size:21px;margin:0 0 10px}#location,small{color:#bbcab3}#game{width:100%;height:min(68vh,608px);background:#202b25;border:2px solid #4f6656;overflow:hidden}canvas{display:block;image-rendering:pixelated}footer{padding:12px 0}#hint{color:#f7d496}
+a{color:#bfdfaa}
